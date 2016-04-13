@@ -26,8 +26,41 @@ This document is under construction.
 
 ### /api/employee/list/top/{kind}/{quantity}/
 + Method: **GET**
++ Header: Authorization(Token <token_number>)
 + Parameters: {kind}(level, top), {quantity}(number of results)
 + Expected result: Employee top level or top score list
 + Example:
 
-`    curl -X GET http://localhost:8000/api/employee/top/level/1/`
+`    curl -X GET http://localhost:8000/api/employee/top/level/1/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
+
+### /api/employee/{employee_id}/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Employee detail
++ Example:
+
+`    curl -X GET http://localhost:8000/api/employee/1/`
+
+### /api/employee/{employee_id}/avatar/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Employee avatar
++ Example:
+
+`    curl -X GET http://localhost:8000/api/employee/1/avatar/`
+
+### /api/employee/{employee_id}/category/list/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Categories allowed to give stars from employees.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/employee/1/category/list/`
+
+### /api/category/{category_id}/subcategory/list/
++ Method: **GET**
++ Parameters: {category_id}(category primary key or id)
++ Expected result: Subcategory list of Categories.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/category/1/subcategory/list/`
