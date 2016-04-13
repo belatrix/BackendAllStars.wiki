@@ -1,0 +1,1 @@
+These are the endpoints for initial version:
