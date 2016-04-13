@@ -2,13 +2,15 @@
 
 This document is under construction.
 
-## Endpoints reference
+# Endpoints reference
 
+## Documentation
 ### /api/docs/
 + Expected result: Swagger API Documentation (web browser)
 
 ![Swagger API](http://i.imgur.com/hkHA5PW.png)
 
+## Employee
 ### /api/employee/authenticate/
 + Method: **POST**
 + Parameters: _username=usuario&password=clave_
@@ -57,6 +59,7 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/employee/1/category/list/`
 
+## Category
 ### /api/category/{category_id}/subcategory/list/
 + Method: **GET**
 + Parameters: {category_id}(category primary key or id)
@@ -64,3 +67,29 @@ This document is under construction.
 + Example:
 
 `    curl -X GET http://localhost:8000/api/category/1/subcategory/list/`
+
+## Stars
+### /api/stars/{employee_id}/list/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Employee stars list.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/stars/1/list/`
+
+### /api/stars/{employee_id}/give/star/to/{employee_id}/
++ Method: **POST**
++ Parameters: {employee_id}(employee primary key or id), _comment=comentario&subcategory_id=1_
++ Expected result: Employee give star to Employee by Id and save comments and subcategory.
++ Example:
+
+`    curl -X POST -d "comment=comentario&subcategory=1" http://localhost:8000/api/stars/1/give/star/to/2/`
+
+## Search
+### /api/search?parameters
++ Method: **GET**
++ Parameters: search terms
++ Expected result: Employee list using search parameters.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/search?parameters`
