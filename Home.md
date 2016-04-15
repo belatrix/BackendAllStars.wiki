@@ -86,10 +86,10 @@ This document is under construction.
 `    curl -X POST -d "comment=comentario&subcategory=1" http://localhost:8000/api/stars/1/give/star/to/2/`
 
 ## Search
-### /api/search?parameters
+### /api/employee/search/{search_term}/
 + Method: **GET**
-+ Parameters: search terms
-+ Expected result: Employee list using search parameters.
++ Parameters: {search_term}
++ Expected result: Employee list using search term.
 + Example:
 
-`    curl -X GET http://localhost:8000/api/search?parameters`
+`    curl -X GET http://localhost:8000/api/employee/search/luis/`
