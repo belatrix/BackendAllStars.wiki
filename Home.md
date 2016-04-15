@@ -59,6 +59,14 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/employee/1/category/list/`
 
+### /api/employee/search/{search_term}/
++ Method: **GET**
++ Parameters: {search_term}
++ Expected result: Employee list using search term.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/employee/search/luis/`
+
 ## Category
 ### /api/category/{category_id}/subcategory/list/
 + Method: **GET**
@@ -85,11 +93,3 @@ This document is under construction.
 
 `    curl -X POST -d "comment=comentario&subcategory=1" http://localhost:8000/api/stars/1/give/star/to/2/`
 
-## Search
-### /api/employee/search/{search_term}/
-+ Method: **GET**
-+ Parameters: {search_term}
-+ Expected result: Employee list using search term.
-+ Example:
-
-`    curl -X GET http://localhost:8000/api/employee/search/luis/`
