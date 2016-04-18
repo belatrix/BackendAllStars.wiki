@@ -93,3 +93,10 @@ This document is under construction.
 
 `    curl -X POST -d "comment=comentario&subcategory=1" http://localhost:8000/api/stars/1/give/star/to/2/`
 
+### /api/stars/{employee_id}/subcategory/list/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Employee stars list by subcategory.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/stars/2/subcategory/list/`
