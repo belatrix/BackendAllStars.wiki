@@ -96,7 +96,23 @@ This document is under construction.
 ### /api/stars/{employee_id}/subcategory/list/
 + Method: **GET**
 + Parameters: {employee_id}(employee primary key or id)
-+ Expected result: Employee stars list by subcategory.
++ Expected result: Employee stars list grouped by subcategories.
 + Example:
 
 `    curl -X GET http://localhost:8000/api/stars/2/subcategory/list/`
+
+### /api/stars/{employee_id}/subcategory/{subcategory_id}/list/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id), {subcategory_id}(subcategory primary key or id)
++ Expected result: Employee stars detailed list by subcategory.
++ Example:
+
+`    curl -X GET http://localhost:8000/api/stars/2/subcategory/3/list/`
+
+### /api/stars/{employee_id}/star/{star_id}/
++ Method: **GET**
++ Parameters: {employee_id}(employee primary key or id), {star_id}(star primary key or id)
++ Expected result: Employee star detail
++ Example:
+
+`    curl -X GET http://localhost:8000/api/stars/2/star/5/`
