@@ -117,10 +117,10 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/stars/2/star/5/`
 
-### /api/stars/top/{top_number}/category/{category_id}/
+### /api/stars/top/{top_number}/{kind}/{kind_id}/
 + Method: **GET**
-+ Parameters: {top_number}(quantity of results), {category_id}(category id)
-+ Expected result: Top list of employee stars (quantity) by category
-+ Example of top 5:
++ Parameters: {top_number}(quantity of results), {kind}(category or subcategory), {kind_id}(category or subcategory id)
++ Expected result: Top list of employee stars (quantity) by category or subcategory
++ Example of top 5 in category 1:
 
 `    curl -X GET http://localhost:8000/api/stars/top/5/category/1/`
