@@ -116,3 +116,11 @@ This document is under construction.
 + Example:
 
 `    curl -X GET http://localhost:8000/api/stars/2/star/5/`
+
+### /api/stars/top/{top_number}/category/{category_id}/
++ Method: **GET**
++ Parameters: {top_number}(quantity of results), {category_id}(category id)
++ Expected result: Top list of employee stars (quantity) by category
++ Example of top 5:
+
+`    curl -X GET http://localhost:8000/api/stars/top/5/category/1/`
