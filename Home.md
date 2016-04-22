@@ -76,6 +76,13 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/category/1/subcategory/list/`
 
+### /api/category/list/
++ Method: **GET**
++ Expected result: Category list
++ Example:
+
+`    curl -X GET http://localhost:8000/api/category/list/`
+
 ## Stars
 ### /api/stars/{employee_id}/list/
 + Method: **GET**
