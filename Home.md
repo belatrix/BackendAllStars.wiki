@@ -59,6 +59,15 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/employee/1/category/list/`
 
+### /api/employee/{employee_id}/reset/password/
++ Method: **UPDATE**
++ Parameters: {employee_id}(employee primary key or id)
+  Comment : password = new_password
++ Expected result: Reset the employee's password.
++ Example:
+
+`    curl -X UPDATE http://localhost:8000/api/employee/4/reset/password/`
+
 ### /api/employee/search/{search_term}/
 + Method: **GET**
 + Parameters: {search_term}
