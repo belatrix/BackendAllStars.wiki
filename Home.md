@@ -4,6 +4,15 @@ This document is under construction.
 
 # Endpoints reference
 
+## Authentication
+### /api/auth/password/
++ Method: **POST**
++ Parameters: _new_password=XXXX&re_new_password=XXXX&current_password=ZZZZ_ (need token)
++ Expected result: User password changed
++ Example: 
+
+`    curl -X POST http://localhost:8000/api/auth/password/ --data 'new_password=foo&re_new_password=foo&current_password=bar' -H 'Authorization: Token bd7a47429f4008d72a50ef419b8b600cfb973f35'`
+
 ## Documentation
 ### /api/docs/
 + Expected result: Swagger API Documentation (web browser)
@@ -58,15 +67,6 @@ This document is under construction.
 + Example:
 
 `    curl -X GET http://localhost:8000/api/employee/1/category/list/`
-
-### /api/employee/{employee_id}/reset/password/
-+ Method: **UPDATE**
-+ Parameters: {employee_id}(employee primary key or id)
-  Comment : password = new_password
-+ Expected result: Reset the employee's password.
-+ Example:
-
-`    curl -X UPDATE http://localhost:8000/api/employee/4/reset/password/`
 
 ### /api/employee/search/{search_term}/
 + Method: **GET**
