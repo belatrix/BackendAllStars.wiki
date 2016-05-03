@@ -35,6 +35,20 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/employee/list/`
 
+### /api/employee/role/list/
++ Method: **GET**
++ Expected result: Employee complete role list
++ Example:
+
+`    curl -X GET http://localhost:8000/api/employee/role/list/`
+
+### /api/employee/location/list/
++ Method: **GET**
++ Expected result: Employee complete location list
++ Example:
+
+`    curl -X GET http://localhost:8000/api/employee/location/list/`
+
 ### /api/employee/list/top/{kind}/{quantity}/
 + Method: **GET**
 + Header: Authorization(Token <token_number>)
