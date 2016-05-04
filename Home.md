@@ -28,6 +28,14 @@ This document is under construction.
 
 `    curl -X POST -d "username=usuario&password=clave" http://localhost:8000/api/employee/authenticate/`
 
+### /api/employee/create/
++ Method: **POST**
++ Parameters: _email=usuername@belatrixsf.com_
++ Expected result: User created.
++ Example:
+
+`    curl -X POST http://localhost:8000/api/employee/create/ -d "email=username@belatrixsf.com"`
+
 ### /api/employee/list/
 + Method: **GET**
 + Expected result: Employee complete list
