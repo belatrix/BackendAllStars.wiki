@@ -74,6 +74,14 @@ This document is under construction.
 
 `    curl -X GET http://localhost:8000/api/employee/1/`
 
+### /api/employee/{employee_id}/activate/
++ Method: **PATCH**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Employee is_active set to True
++ Example:
+
+`    curl -X PATCH http://localhost:8000/api/employee/1/activate/`
+
 ### /api/employee/{employee_id}/avatar/
 + Method: **GET**
 + Parameters: {employee_id}(employee primary key or id)
@@ -89,6 +97,14 @@ This document is under construction.
 + Example:
 
 `    curl -X GET http://localhost:8000/api/employee/1/category/list/`
+
+### /api/employee/{employee_id}/deactivate/
++ Method: **PATCH**
++ Parameters: {employee_id}(employee primary key or id)
++ Expected result: Employee is_active set to False
++ Example:
+
+`    curl -X PATCH http://localhost:8000/api/employee/1/deactivate/`
 
 ### /api/employee/search/{search_term}/
 + Method: **GET**
